@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | CupMaster Premium</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-box {
+            background: #fff;
+            padding: 40px;
+            box-shadow: var(--card-shadow);
+            border-bottom: 3px solid var(--accent-color);
+            height: 100%;
+            transition: transform 0.3s;
+        }
+
+        .contact-box:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo/WhatsApp Image 2026-02-10 at 10.05.26 AM (1).jpeg" alt="Logo">
+                <span>CUP<span style="color: var(--accent-color);">MASTER</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-3">
+                        <a href="contact.html" class="btn btn-premium">Get Quote</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="py-5 bg-light-premium" style="margin-top: 80px;">
+        <div class="container py-5 text-center animate__animated animate__fadeInDown">
+            <h1 class="display-3 fw-bold">Let's Connect</h1>
+            <p class="lead text-muted">Start your custom order or ask us anything.</p>
+        </div>
+    </header>
+
+    <!-- Contact Info Cards -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4 reveal">
+                    <div class="contact-box text-center">
+                        <i class="fas fa-map-marker-alt fa-2x mb-3 text-muted"></i>
+                        <h4>Visit Us</h4>
+                        <p class="text-muted">123 Industrial Park,<br>City, State 12345</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="contact-box text-center">
+                        <i class="fas fa-envelope fa-2x mb-3 text-muted"></i>
+                        <h4>Email Us</h4>
+                        <p class="text-muted">General: info@cupmaster.com<br>Sales: sales@cupmaster.com</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="contact-box text-center">
+                        <i class="fas fa-phone-alt fa-2x mb-3 text-muted"></i>
+                        <h4>Call Us</h4>
+                        <p class="text-muted">Mon-Fri 9am-6pm<br>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="py-5 bg-light-premium">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="bg-white p-5 shadow-sm" style="border-radius: 0;">
+                        <h3 class="mb-4 fw-bold">Send us a Message</h3>
+                        <div id="formStatus"></div>
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label text-muted small fw-bold text-uppercase">Name</label>
+                                    <input type="text" class="form-control" required style="border-radius: 0;">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-muted small fw-bold text-uppercase">Email</label>
+                                    <input type="email" class="form-control" required style="border-radius: 0;">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label text-muted small fw-bold text-uppercase">Subject / Inquiry
+                                        Type</label>
+                                    <select class="form-select"
+                                        style="border-radius: 0; padding: 15px; border-color: #e1e1e1;">
+                                        <option selected>General Inquiry</option>
+                                        <option value="1">Wholesale Quote</option>
+                                        <option value="2">Custom Printing</option>
+                                        <option value="3">Partnership</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label text-muted small fw-bold text-uppercase">Message</label>
+                                    <textarea class="form-control" rows="5" required
+                                        style="border-radius: 0;"></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-premium w-100">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <div style="height: 400px; filter: grayscale(100%);"> <!-- Grayscale map for premium look -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1841269784373!2d-73.9877312845941!3d40.75797467932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1626359516345!5m2!1sen!2sus"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6">
+                    <h3>CUP<span style="color: var(--accent-color);">MASTER</span></h3>
+                    <p>Premium sustainable paper cups for businesses that care about quality and the environment.</p>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white mb-4">Explore</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="about.html">About Us</a></li>
+                        <li class="mb-2"><a href="services.html">Products</a></li>
+                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Contact</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> 123 Industrial Park, City</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> sales@cupmaster.com</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i> +1 (555) 123-4567</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Newsletter</h5>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="Your Email"
+                            style="border-radius: 0; border: none;">
+                        <button class="btn btn-premium" type="button"
+                            style="border-color: #fff; color: #fff;">GO</button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 pt-4 border-top border-secondary text-muted">
+                <small>&copy; 2024 CupMaster. All Rights Reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
